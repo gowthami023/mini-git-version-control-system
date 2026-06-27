@@ -1,0 +1,2 @@
+Hello Mini Git
+This is test file
